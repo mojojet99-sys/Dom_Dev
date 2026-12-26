@@ -1,0 +1,22 @@
+# Other people's code
+Repo_References/
+Citadelle-Kits-*/
+
+# Reinstall with: npm install
+node_modules/
+
+# Local test server: Mojang/Paper files, world, logs with player names and IPs
+server/
+
+# Logins and secrets
+.env
+.env.*
+*.pem
+*.key
+nmp-cache/
+config.local.json
+
+# Logs and saved opponent data
+logs/
+*.log
+opponents/
